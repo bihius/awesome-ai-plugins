@@ -2,8 +2,8 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "name": "awesome-ai-plugins",
   "version": "1.0.0",
-  "last_updated": "2026-12-29",
-  "total": 2761,
+  "last_updated": "2026-12-30",
+  "total": 2775,
   "platforms": [
     "codex",
     "grok",
@@ -10982,6 +10982,21 @@
       ]
     },
     {
+      "name": "dopedesign",
+      "url": "https://github.com/cheesesocrates/dopedesign",
+      "owner": "cheesesocrates",
+      "repo": "dopedesign",
+      "description": "Agent skill that designs and builds a website from a one-line brief, with separate notes for 17 kinds of site and a check of the result on phone and desktop",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/cheesesocrates/dopedesign#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
       "name": "DRFT",
       "url": "https://github.com/myekini/drft-skill",
       "owner": "myekini",
@@ -12776,6 +12791,21 @@
       "source": "awesome-ai-plugins",
       "platform": "agent-skills",
       "installation_url": "https://github.com/postoncehq/postonce-skills#readme",
+      "commercial_candidate": true,
+      "ecosystems": [
+        "agent-skills"
+      ]
+    },
+    {
+      "name": "PostTab",
+      "url": "https://github.com/posttab/posttab-mcp",
+      "owner": "posttab",
+      "repo": "posttab-mcp",
+      "description": "Agent Skills (`posttab`, `git-diff-to-social-launch`, `repurpose-markdown-to-social`, `social-listening-lead-finder`) and local-first browser-native STDIO MCP server (`npx -y posttab-mcp`, 22 tools) to publish, natively schedule (5 platforms) or queue (6 platforms), listen on X/LinkedIn/Reddit/Substack, and sync analytics across 11 platforms using your real browser tabs with zero social API keys ([posttab.app](https://posttab.app))",
+      "category": "Agent Skills",
+      "source": "awesome-ai-plugins",
+      "platform": "agent-skills",
+      "installation_url": "https://github.com/posttab/posttab-mcp#readme",
       "commercial_candidate": true,
       "ecosystems": [
         "agent-skills"
@@ -15127,6 +15157,21 @@
       ]
     },
     {
+      "name": "AnchorPulse",
+      "url": "https://github.com/NGrey9/anchorpulse",
+      "owner": "NGrey9",
+      "repo": "anchorpulse",
+      "description": "MCP server: Local-first, zero-dependency Solana Anchor IDL inspector, breaking-change diff engine with SARIF 2.1.0 output, 8-rule Rust static security scanner, and offline Ed25519 PDA blueprint generator",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/NGrey9/anchorpulse#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
       "name": "Android Engineering Skills",
       "url": "https://github.com/lennonpetrick/android-engineering-skills",
       "owner": "lennonpetrick",
@@ -15843,6 +15888,21 @@
       "platform": "claude-code",
       "ecosystems": [
         "claude-code"
+      ]
+    },
+    {
+      "name": "BugSnap MCP",
+      "url": "https://github.com/NGrey9/bugsnap-mcp",
+      "owner": "NGrey9",
+      "repo": "bugsnap-mcp",
+      "description": "MCP server: Local-first Chrome MV3 bug capture extension, loopback collector, and stdio server with 3-layer zero-leak secret and PII redaction backed by SQLite WAL",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/NGrey9/bugsnap-mcp#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
       ]
     },
     {
@@ -18513,6 +18573,21 @@
       "commercial_candidate": false
     },
     {
+      "name": "HookGuard",
+      "url": "https://github.com/NGrey9/hookguard",
+      "owner": "NGrey9",
+      "repo": "hookguard",
+      "description": "MCP server: Local-first, zero-dependency webhook signature verifier across 7 providers, O(n) static handler security auditor with SARIF 2.1.0 output, and loopback replay chaos runner",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/NGrey9/hookguard#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
       "name": "humanizer-ru",
       "url": "https://github.com/Vladimir-Human/humanizer-ru",
       "owner": "Vladimir-Human",
@@ -18692,6 +18767,21 @@
       "platform": "codex",
       "ecosystems": [
         "codex"
+      ]
+    },
+    {
+      "name": "Info+ for Claude",
+      "url": "https://github.com/Liminality-Visions/Info-Plus-for-Claude",
+      "owner": "Liminality-Visions",
+      "repo": "Info-Plus-for-Claude",
+      "description": "Claude Code mod that shows plan limits, context, cost and tokens above the message box, and saves prompts with fill-in blanks that can repeat each time Claude finishes",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "commercial_candidate": false,
+      "install_url": "https://raw.githubusercontent.com/Liminality-Visions/Info-Plus-for-Claude/HEAD/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
       ]
     },
     {
@@ -21150,6 +21240,21 @@
       "commercial_candidate": false
     },
     {
+      "name": "PinFence",
+      "url": "https://github.com/NGrey9/pinfence",
+      "owner": "NGrey9",
+      "repo": "pinfence",
+      "description": "MCP server: Local-first, zero-dependency MCP tool-poisoning scanner, stealth Unicode Tag-Block/BiDi decoder, SARIF 2.1.0 exporter, and cryptographic SHA-256 mcp.lock.json rug-pull verifier",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/NGrey9/pinfence#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
       "name": "Pixel",
       "url": "https://github.com/Pixel-CLI/pixel",
       "owner": "Pixel-CLI",
@@ -21652,6 +21757,21 @@
       "source": "awesome-ai-plugins",
       "installation_url": "https://github.com/rishibanota/remembrandt#readme",
       "commercial_candidate": false
+    },
+    {
+      "name": "ReMynd",
+      "url": "https://github.com/move37-com/remynd-mcp",
+      "owner": "move37-com",
+      "repo": "remynd-mcp",
+      "description": "MCP server: lets Claude, Codex, and any MCP client search the focused windows and local audio transcriptions ReMynd captures on your Mac, stored on your computer by default",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/move37-com/remynd-mcp#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
+      ]
     },
     {
       "name": "Repo Audit",
@@ -22420,6 +22540,17 @@
       "ecosystems": [
         "claude-code"
       ]
+    },
+    {
+      "name": "SplitSession",
+      "url": "https://github.com/Misyuk-T/splitsession",
+      "owner": "Misyuk-T",
+      "repo": "splitsession",
+      "description": "Local MCP server and Chrome extension for isolated per-container browser sessions (cookies, proxies, domain rules, and agent window) across Claude Code, Codex, Cursor, and Antigravity",
+      "category": "Development & Workflow",
+      "source": "awesome-ai-plugins",
+      "installation_url": "https://github.com/Misyuk-T/splitsession#readme",
+      "commercial_candidate": false
     },
     {
       "name": "sqlite-graph-memory",
@@ -23966,6 +24097,21 @@
       ]
     },
     {
+      "name": "AgentAwake",
+      "url": "https://github.com/SyncEdge/agentawake-releases",
+      "owner": "SyncEdge",
+      "repo": "agentawake-releases",
+      "description": "Claude Code plugin whose session-start hook recommends running background jobs under `caffeinate -i` to prevent idle sleep on macOS; closing the lid is subject to macOS power settings. Requires the separately installed AgentAwake app (paid, 14-day free trial)",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "commercial_candidate": false,
+      "install_url": "https://raw.githubusercontent.com/SyncEdge/agentawake-releases/HEAD/claude-code/agentawake/.claude-plugin/plugin.json",
+      "platform": "claude-code",
+      "ecosystems": [
+        "claude-code"
+      ]
+    },
+    {
       "name": "AgentBadge MCP",
       "url": "https://github.com/spreadzp/agentbadge-mcp",
       "owner": "spreadzp",
@@ -25329,6 +25475,21 @@
       ]
     },
     {
+      "name": "CertCliff 2027",
+      "url": "https://github.com/NGrey9/certcliff-2027",
+      "owner": "NGrey9",
+      "repo": "certcliff-2027",
+      "description": "MCP server: Offline, zero-dependency ASN.1 DER X.509 TLS certificate cliff auditor for CA/B Forum SC-081v3 validity limits and Chrome 164+ ECDSA P-256 CA distrust with SARIF 2.1.0 and ACME ARI remediation plans",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/NGrey9/certcliff-2027#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
       "name": "cguard",
       "url": "https://github.com/simon-init/cguard",
       "owner": "simon-init",
@@ -25983,6 +26144,21 @@
       "platform": "mcp",
       "installation_url": "https://github.com/waynehamadi/datacircle-plugin#readme",
       "commercial_candidate": true,
+      "ecosystems": [
+        "mcp"
+      ]
+    },
+    {
+      "name": "DataExit Kit",
+      "url": "https://github.com/NGrey9/dataexit-eu-act",
+      "owner": "NGrey9",
+      "repo": "dataexit-eu-act",
+      "description": "MCP server: Offline, zero-dependency EU Data Act Article 29 cloud switching and egress-fee compliance auditor using BigInt cent-exact math and Art. 25/29 switching notice generation",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/NGrey9/dataexit-eu-act#readme",
+      "commercial_candidate": false,
       "ecosystems": [
         "mcp"
       ]
@@ -27779,6 +27955,21 @@
       "platform": "codex",
       "ecosystems": [
         "codex"
+      ]
+    },
+    {
+      "name": "JEV Perspective Video Safety Gate MCP",
+      "url": "https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp",
+      "owner": "ldc861117",
+      "repo": "jev-perspective-video-safety-gate-mcp",
+      "description": "MCP server: drop-in Google Perspective API shutdown (2026-12-31) migration and multimodal video safety gate with v1alpha1 wire proxy, shadow replay calibrator, CycloneDX/SPDX SBOM, and zero-key stdio/HTTP tools",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
       ]
     },
     {
@@ -33528,6 +33719,21 @@
       "source": "awesome-ai-plugins",
       "installation_url": "https://github.com/getrodinia/rodinia-gemini-extension#readme",
       "commercial_candidate": true
+    },
+    {
+      "name": "RowFence",
+      "url": "https://github.com/NGrey9/rowfence",
+      "owner": "NGrey9",
+      "repo": "rowfence",
+      "description": "MCP server: Local-first, zero-dependency PostgreSQL and Supabase RLS policy auditor, multi-tenant access matrix simulator, zero-downtime migration gate, and pgTAP test generator",
+      "category": "Tools & Integrations",
+      "source": "awesome-ai-plugins",
+      "platform": "mcp",
+      "installation_url": "https://github.com/NGrey9/rowfence#readme",
+      "commercial_candidate": false,
+      "ecosystems": [
+        "mcp"
+      ]
     },
     {
       "name": "ru-text",
